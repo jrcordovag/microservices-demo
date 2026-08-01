@@ -1,0 +1,7 @@
+#ambiente virtual y secretos
+myenv/
+venv/
+.env
+
+#archivos del IDE
+.vscode/

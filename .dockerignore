@@ -1,0 +1,22 @@
+#ambiente virtual y secretos
+myenv/
+venv/
+.env
+
+#archivos del IDE
+.vscode/
+
+#control de versiones
+.git
+.gitignore
+.gitattributes
+
+#archivos de docker
+Dockerfile*
+docker-compose*
+.docker/
+
+#Documentacion
+**/*.md
+docs/
+LICENSE
