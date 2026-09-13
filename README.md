@@ -17,7 +17,7 @@ producción.
 
 ### Construir y levantar servicios
 ```bash
-docker compose up --build .
+docker compose up --build
 ```
 
 ### Probar endpoints
